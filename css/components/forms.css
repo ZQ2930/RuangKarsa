@@ -1,0 +1,32 @@
+label { display: block; font-weight: 700; font-size: 12.5px; margin: 14px 0 6px; }
+
+.field {
+  width: 100%; padding: 12px 14px;
+  border: 1px solid var(--line); border-radius: 12px;
+  background: var(--card); font: inherit; color: var(--ink);
+}
+.field--upload { text-align: center; border-style: dashed; color: var(--muted); }
+.field--upload strong { display: block; font-weight: 700; color: var(--ink); }
+
+.search-box {
+  display: flex; gap: 10px; align-items: center;
+  background: var(--card); border: 1px solid var(--line);
+  border-radius: 14px; padding: 12px 14px;
+  color: var(--muted); cursor: pointer;
+}
+.search-box input {
+  flex: 1; min-width: 0;
+  border: 0; background: none; outline: 0;
+  font: inherit; color: var(--ink);
+}
+
+.chips { display: flex; gap: 8px; overflow-x: auto; padding: 0 18px; scrollbar-width: none; }
+.chips::-webkit-scrollbar { display: none; }
+.chip {
+  flex: none; padding: 8px 14px; border-radius: 99px;
+  border: 1px solid var(--line); background: var(--card); color: var(--ink);
+  font-weight: 600; font-size: 12.5px; cursor: pointer;
+}
+.chip.is-active { background: var(--green); border-color: var(--green); color: #fff; }
+
+.chips--spaced { margin: 12px 0; }

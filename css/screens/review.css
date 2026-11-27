@@ -1,0 +1,8 @@
+.rating-stars { display: flex; justify-content: center; gap: 6px; margin: 10px 0; }
+.rating-stars span { cursor: pointer; }
+.rating-stars svg.icon { width: 32px; height: 32px; fill: var(--orange); stroke: var(--orange); }
+
+.flow-step { margin-bottom: 10px; }
+.flow-step__num { width: 28px; height: 28px; font-size: 12px; background: var(--orange); }
+.flow-step__label { font-size: 13px; font-weight: 600; }
+.rating-stars span.is-off { opacity: .25; }

@@ -1,0 +1,15 @@
+.payment-option {
+  display: flex; align-items: center; gap: 12px;
+  padding: 13px; margin-bottom: 8px;
+  border: 1.5px solid var(--line); border-radius: 14px;
+  background: var(--card); font-weight: 600; cursor: pointer;
+}
+.payment-option.is-selected { border-color: var(--green); background: var(--surface); }
+.payment-option__radio {
+  margin-left: auto; width: 18px; height: 18px;
+  border-radius: 50%; border: 2px solid var(--line);
+}
+.payment-option.is-selected .payment-option__radio { border: 5px solid var(--green); }
+
+.order-summary__thumb { width: 60px; height: 60px; flex: none; }
+.order-summary__total { padding: 12px 0; border-top: 1px solid var(--line); margin-top: 10px; }

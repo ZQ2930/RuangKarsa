@@ -1,0 +1,4 @@
+.profile-cover { height: 120px; background: linear-gradient(135deg, #0f3d26, #4f9a6a); }
+.profile-cover .icon-btn { margin: 16px 18px; }
+.profile-body { margin-top: -36px; }
+.profile-name { margin-top: 8px; }

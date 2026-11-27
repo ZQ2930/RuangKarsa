@@ -1,0 +1,31 @@
+.topbar {
+  display: flex; align-items: center; gap: 10px;
+  padding: 14px 18px;
+  position: sticky; top: 0; z-index: 3; background: var(--bg);
+}
+.topbar b { flex: 1; font-size: 16px; }
+.topbar--home { padding-top: 18px; }
+.topbar--home b { font-size: 17px; }
+
+.tabs { display: flex; border-bottom: 1px solid var(--line); margin: 18px 18px 14px; }
+.tabs__item { flex: 1; text-align: center; padding: 10px 0; color: var(--muted); font-weight: 600; cursor: pointer; }
+.tabs__item.is-active { color: var(--ink); border-bottom: 2.5px solid var(--green); margin-bottom: -1px; }
+
+/* Tab bar bawah */
+.tabbar {
+  display: flex; justify-content: space-around; align-items: flex-end;
+  padding: 8px 6px calc(10px + env(safe-area-inset-bottom, 0px));
+  background: var(--card); border-top: 1px solid var(--line);
+}
+.tabbar button {
+  width: 64px; border: 0; background: none; cursor: pointer;
+  display: flex; flex-direction: column; align-items: center; gap: 3px;
+  color: var(--muted); font: inherit; font-size: 10.5px; font-weight: 600;
+}
+.tabbar button.is-active { color: var(--link); }
+.tabbar__fab {
+  width: 50px; height: 50px; margin-top: -22px;
+  display: grid; place-items: center;
+  border-radius: 50%; background: var(--orange); color: #fff;
+  box-shadow: 0 6px 16px rgba(240, 138, 28, .45);
+}

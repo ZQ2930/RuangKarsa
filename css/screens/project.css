@@ -1,0 +1,24 @@
+.project-title { font-size: 17px; }
+
+/* Stepper status proyek */
+.stepper { display: flex; justify-content: space-between; position: relative; margin: 6px 0 18px; }
+.stepper::before {
+  content: ""; position: absolute; left: 12%; right: 12%; top: 14px;
+  height: 2px; background: var(--line);
+}
+.stepper__step {
+  flex: 1; position: relative; text-align: center;
+  font-size: 11px; font-weight: 600; color: var(--muted);
+}
+.stepper__dot {
+  display: grid; place-items: center;
+  width: 30px; height: 30px; margin: 0 auto 5px;
+  border-radius: 50%; background: var(--line); color: #fff;
+  font-style: normal; font-weight: 800;
+}
+.stepper__step.is-done .stepper__dot { background: var(--green); }
+.stepper__step.is-current .stepper__dot { background: var(--orange); }
+.stepper__step.is-done,
+.stepper__step.is-current { color: var(--ink); }
+
+.project-meta { margin: 4px 0 16px; }

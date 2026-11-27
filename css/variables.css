@@ -1,0 +1,32 @@
+/* Design token + tema. Tema gelap mengikuti sistem, atau dipaksa lewat [data-theme]. */
+:root {
+  --bg: #f4f6f3;
+  --card: #fff;
+  --ink: #14201a;
+  --muted: #667267;
+  --line: #e5e9e3;
+  --green: #0f3d26;
+  --green-2: #1c5a3a;
+  --orange: #f08a1c;
+  --surface: #eaf1ea;
+  --outer: #dfe5dc;      /* latar di luar frame ponsel */
+  --link: var(--green-2);
+  --badge-warn-text: #c26d0a;
+  --verified: #2e9b4f;
+
+  box-sizing: border-box;
+  padding-top: env(safe-area-inset-top, 0px);
+  padding-bottom: env(safe-area-inset-bottom, 0px);
+}
+
+/* Nilai tema gelap ditulis sekali sebagai blok, lalu dipakai di dua selector. */
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg: #0d1410; --card: #162019; --ink: #eef2ec; --muted: #9aa89c;
+    --line: #25332a; --surface: #1d2c22; --outer: #070b08; --link: #8fd1a4;
+  }
+}
+:root[data-theme="dark"] {
+  --bg: #0d1410; --card: #162019; --ink: #eef2ec; --muted: #9aa89c;
+  --line: #25332a; --surface: #1d2c22; --outer: #070b08; --link: #8fd1a4;
+}

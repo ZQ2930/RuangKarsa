@@ -1,0 +1,34 @@
+/* Kelas kecil serbaguna – dipakai untuk menggantikan inline style. */
+.pad-x { padding: 0 18px; }
+.text-muted { color: var(--muted); font-size: 12.5px; }
+.text-accent { color: var(--orange); font-weight: 800; }
+.text-accent--lg { font-size: 17px; }
+.verified { color: var(--verified); }
+.clickable { cursor: pointer; }
+
+.row { display: flex; gap: 12px; align-items: center; }
+.row--between { justify-content: space-between; }
+.row--top { align-items: flex-start; }
+.row--tight { gap: 4px; }
+.row--compact { gap: 8px; }
+.grow { flex: 1; min-width: 0; }
+
+.grid-2 { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+.grid-4 { display: grid; grid-template-columns: repeat(4, 1fr); gap: 8px; }
+
+.mt-4 { margin-top: 4px; } .mt-8 { margin-top: 8px; } .mt-10 { margin-top: 10px; }
+.mt-12 { margin-top: 12px; } .mt-14 { margin-top: 14px; } .mt-16 { margin-top: 16px; }
+.mb-10 { margin-bottom: 10px; }
+.spacer-12 { height: 12px; }
+.text-center { text-align: center; }
+
+.h-scroll {
+  display: flex; gap: 12px; overflow-x: auto;
+  padding: 0 18px; scrollbar-width: none;
+}
+.h-scroll::-webkit-scrollbar { display: none; }
+
+.text-bold { font-weight: 700; }
+.my-12 { margin: 12px 0; }
+.mt-2 { margin-top: 2px; }
+.my-4 { margin: 4px 0; }

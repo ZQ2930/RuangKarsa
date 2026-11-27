@@ -1,0 +1,15 @@
+.detail-cover { position: relative; }
+.detail-cover .tile { height: 230px; border-radius: 0 0 28px 28px; }
+.detail-cover .icon-btn { position: absolute; top: 16px; left: 18px; }
+
+.package-option {
+  flex: 1; text-align: center; padding: 12px 6px;
+  border: 1.5px solid var(--line); border-radius: 14px;
+  background: var(--card); cursor: pointer;
+}
+.package-option.is-selected {
+  border-color: var(--orange);
+  background: color-mix(in srgb, var(--orange) 10%, var(--card));
+}
+
+.detail-desc { font-size: 13px; }

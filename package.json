@@ -1,0 +1,10 @@
+{
+  "name": "ruang-karsa-prototype",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Prototipe aplikasi marketplace jasa kreatif UMKM Tangerang Selatan",
+  "scripts": {
+    "start": "npx serve ."
+  }
+}

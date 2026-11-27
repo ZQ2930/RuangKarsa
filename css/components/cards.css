@@ -1,0 +1,40 @@
+.card {
+  background: var(--card); border: 1px solid var(--line);
+  border-radius: 16px; padding: 14px;
+}
+
+/* Judul seksi + tautan "Lihat semua" */
+.section-head {
+  display: flex; justify-content: space-between; align-items: baseline;
+  margin: 22px 18px 10px;
+}
+.section-head--flush { margin: 22px 0 10px; }
+.section-head--compact { margin: 18px 0 10px; }
+.section-head--tight { margin: 20px 0 10px; }
+.section-head a { font-size: 12.5px; font-weight: 700; color: var(--link); cursor: pointer; }
+
+/* Kartu jasa di daftar */
+.service-card { display: flex; gap: 12px; padding: 10px; margin: 0 18px 10px; cursor: pointer; }
+.service-card .tile { width: 92px; height: 92px; flex: none; }
+.service-card__title { display: block; font-size: 13.5px; line-height: 1.3; }
+
+.rating-tag { display: inline-flex; align-items: center; gap: 3px; font-size: 12px; font-weight: 700; }
+.rating-tag svg.icon { width: 13px; height: 13px; fill: var(--orange); stroke: var(--orange); }
+.rating-tag__count { font-weight: 500; }
+
+/* Kartu statistik kecil */
+.stats-row { display: flex; gap: 10px; }
+.stats-row .card { flex: 1; padding: 12px; }
+.stats-row b { display: block; font-size: 17px; color: var(--orange); }
+
+.stat { flex: 1; text-align: center; }
+.stat b { display: block; font-size: 17px; }
+
+.badge {
+  font-size: 11px; font-weight: 700;
+  padding: 4px 9px; border-radius: 99px;
+  background: var(--surface); color: var(--link);
+}
+.badge--warn { background: rgba(240, 138, 28, .16); color: var(--badge-warn-text); }
+
+.order-row { padding: 12px 0; border-top: 1px solid var(--line); }

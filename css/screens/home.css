@@ -1,0 +1,24 @@
+.hero {
+  position: relative; overflow: hidden;
+  margin: 16px 18px 0; padding: 22px;
+  border-radius: 22px; color: #fff;
+  background: linear-gradient(135deg, #0f3d26, #1f6b43);
+}
+.hero::after {
+  content: ""; position: absolute; right: -30px; top: -30px;
+  width: 130px; height: 130px; border-radius: 50%;
+  background: rgba(240, 138, 28, .35);
+}
+.hero h2 { position: relative; font-size: 21px; }
+.hero p { position: relative; opacity: .85; margin: 6px 0 16px; font-size: 13px; }
+.hero .btn { position: relative; width: auto; padding: 11px 18px; font-size: 13px; }
+.hero__avatars { position: absolute; right: 16px; bottom: 18px; display: flex; }
+.hero__avatars .avatar { width: 42px; height: 42px; border: 2px solid #fff; margin-left: -12px; }
+
+.category { flex: none; width: 76px; text-align: center; font-size: 11.5px; font-weight: 600; cursor: pointer; }
+.category .tile { width: 60px; height: 60px; margin: 0 auto 6px; }
+
+.creator-card { flex: none; width: 132px; text-align: center; cursor: pointer; }
+.creator-card b { font-size: 13px; }
+
+.safe-pay { margin: 6px 18px 0; background: var(--surface); }

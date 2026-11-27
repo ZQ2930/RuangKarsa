@@ -1,0 +1,16 @@
+/* Tile ilustrasi (SVG penuh) */
+.tile { position: relative; overflow: hidden; display: grid; place-items: center; color: #fff; border-radius: 14px; }
+.tile > svg { position: absolute; inset: 0; width: 100%; height: 100%; }
+
+/* Avatar wajah (SVG) */
+.avatar {
+  width: 46px; height: 46px; flex: none; overflow: hidden;
+  display: grid; place-items: center;
+  border-radius: 50%; color: #fff; font-weight: 800;
+}
+.avatar svg { width: 100%; height: 100%; display: block; }
+.avatar--52 { width: 52px; height: 52px; margin: 0 auto 8px; }
+.avatar--56 { width: 56px; height: 56px; margin: 0 auto 8px; }
+.avatar--72 { width: 72px; height: 72px; border: 4px solid var(--bg); }
+
+.tile--square { aspect-ratio: 1; }
