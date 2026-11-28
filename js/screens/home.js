@@ -37,7 +37,7 @@ export const renderHome = () => `
 
   <div class="hero">
     <h2>Kreator lokal untuk usaha Anda</h2>
-    <p>Karya Usaha Lokal. Cepat, dekat, dan dana aman.</p>
+    <p>Karya Kreator Lokal. Cepat, dekat, dan dana aman.</p>
     <button class="btn" ${act("navigate", { screen: "post" })}>Posting kebutuhan</button>
     <div class="hero__avatars">${[0, 1, 2].map((variant) => avatar(variant)).join("")}</div>
   </div>
